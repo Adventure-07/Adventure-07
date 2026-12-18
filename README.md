@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9a3412,50:ea580c,100:0f766e&height=190&section=header&text=Jaghannathan%20M&fontSize=44&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Bioinformatics%20Engineer%20%7C%203D%20BioTech%20Web%20Apps%20%26%20Genomics%20Pipelines&descAlignY=63&descSize=16" width="100%"/>
+<img src="./assets/hero-banner.svg" width="100%" alt="Jaghannathan M — Bioinformatics Engineer"/>
 
 <div align="center">
 
