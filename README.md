@@ -1,203 +1,141 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jaghannathan%20M&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Bioinformatics%20Undergraduate%20%7C%20Computational%20Biology%20%26%20AI%20Enthusiast&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9a3412,50:ea580c,100:0f766e&height=190&section=header&text=Jaghannathan%20M&fontSize=44&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Bioinformatics%20Engineer%20%7C%203D%20BioTech%20Web%20Apps%20%26%20Genomics%20Pipelines&descAlignY=63&descSize=16" width="100%"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there!+I'm+Jaghannathan+%F0%9F%91%8B;Bioinformatics+%2B+AI+%7C+SASTRA+University;DNA+%7C+NGS+%7C+Python+%7C+Linux+%7C+C;Build+at+the+intersect+of+CS+%26+Life+Sciences)](https://git.io/typing-svg)
-
-</div>
-
----
-
-## 🧬 About Me
-
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```python
-class Jaghannathan:
-    name        = "Jaghannathan M"
-    location    = "Thanjavur, Tamil Nadu, India"
-    degree      = "B.Tech – Bioinformatics @ SASTRA Deemed University"
-    email       = "jaghannathan04092006@gmail.com"
-
-    stack = [
-        "Python", "C", "C++", "Perl", "R",
-        "Shell Scripting", "SQL", "Linux",
-        "BLAST", "NCBI Tools", "NGS Pipelines"
-    ]
-
-    currently_learning = [
-        "Advanced Computational Biology",
-        "Machine Learning for Genomics",
-        "Prompt Engineering & LLMs",
-        "Structural Bioinformatics"
-    ]
-
-    fun_fact = "I analyze DNA sequences for fun 🧬"
-
-    def motto(self):
-        return "Bridging Code and Biology — one sequence at a time."
-```
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Perl](https://img.shields.io/badge/Perl-39457E?style=flat-square&logo=perl&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Bioinformatics & Tools**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Shell Script](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![NCBI](https://img.shields.io/badge/NCBI_BLAST-336699?style=flat-square&logo=data:image/png;base64,&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**AI & Research**
-
-![AI](https://img.shields.io/badge/AI_Fundamentals-FF6F00?style=flat-square&logo=openai&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7B2FBE?style=flat-square&logo=anthropic&logoColor=white)
-![NGS](https://img.shields.io/badge/NGS_Workflows-38BDAE?style=flat-square&logo=dna&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/jaghannathan">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jaghannathan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-<a href="https://github.com/jaghannathan">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaghannathan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
-
-</div>
-
----
-
-## 🔥 Streak Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=jaghannathan&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jaghannathan&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/jaghannathan)
-
-</div>
-
----
-
-## 🏆 Trophy Wall
-
-<div align="center">
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=jaghannathan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/jaghannathan)
-
-</div>
-
----
-
-## 💼 Work Experience
-
-<details>
-<summary>🔬 <strong>Insilicomics Research Pvt. Ltd.</strong> — Bioinformatics / NGS Intern &nbsp;|&nbsp; Dec 2025 – Jan 2026 &nbsp;|&nbsp; Remote / India</summary>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3200&pause=1000&color=EA580C&center=true&vCenter=true&width=760&lines=Bioinformatics+Engineer+%40+SASTRA+Deemed+University;3D+BioTech+Web+Apps+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Three.js;NGS%2C+scRNA-seq%2C+Variant+Calling+%26+Phylogenetics;Molecular+Docking+%C2%B7+RDKit+ADME+%C2%B7+Offline+AI)](https://adventure-07.github.io/Jaghannathan-Lab-3D/)
 
 <br/>
 
-> ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![BLAST](https://img.shields.io/badge/BLAST-336699?style=flat-square&logoColor=white) ![NCBI](https://img.shields.io/badge/NCBI-336699?style=flat-square&logoColor=white) ![Shell](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+[![Live 3D DNA Portfolio](https://img.shields.io/badge/3D_DNA_Portfolio-Explore_Live-ea580c?style=for-the-badge&logo=vercel&logoColor=white)](https://adventure-07.github.io/Jaghannathan-Lab-3D/)
+[![HelixForge Studio](https://img.shields.io/badge/HelixForge_Studio-Live_Workbench-0d9488?style=for-the-badge&logo=netlify&logoColor=white)](https://helixforge-studio.netlify.app)
+[![BatchADME Studio](https://img.shields.io/badge/BatchADME_Studio-Live_Cockpit-4f46e5?style=for-the-badge&logo=netlify&logoColor=white)](https://batchadme-studio.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaghannathan-m-06281b371)
 
-- Executed end-to-end **NGS analysis workflows** using Linux-based bioinformatics tools and pipelines.
-- Performed **sequence analysis** and homology searches using BLAST against NCBI databases.
-- Developed **shell scripts** to automate repetitive bioinformatics data processing tasks.
-- Built **scripting and automation** skills applicable to large-scale biological dataset management.
+</div>
+
+---
+
+## 🧬 Engineering Profile
+
+```python
+class Jaghannathan:
+    name       = "Jaghannathan M"
+    role       = "Bioinformatics Engineer"
+    degree     = "B.Tech Bioinformatics (Third Year · Expected 2028)"
+    university = "SASTRA Deemed University, Thanjavur, India"
+    internships = [
+        "InSilicoMics Research Pvt. Ltd. — Drug Design & Molecular Docking (Coimbatore, Offline)",
+        "InSilicoMics Research Pvt. Ltd. — NGS & Genomics (Ooty, Offline)",
+    ]
+    focus = [
+        "Interactive BioTech Web Platforms (React, TypeScript, Three.js, FastAPI)",
+        "Automated Genomics & Single-Cell Pipelines (Nextflow, scRNA-seq, VCF, Phylogenetics)",
+        "Cheminformatics & Docking (RDKit, Batch ADME, AutoDock Vina, ChEMBL)",
+        "Zero-Install Offline Scientific AI (llama.cpp Vulkan / Apple Metal)",
+    ]
+```
+
+---
+
+## 🌐 Live BioTech Web Platforms
+
+| Platform | Overview | Stack | Links |
+|:---------|:---------|:------|:------|
+| 🧬 **Jaghannathan Lab 3D** | Sculptural 3D DNA Double Helix portfolio with 13 zoomable molecular loci showcasing genomics, docking, and AI systems | `React 19` `Three.js` `TypeScript` | [Live Site](https://adventure-07.github.io/Jaghannathan-Lab-3D/) · [Repo](https://github.com/Adventure-07/Jaghannathan-Lab-3D) |
+| ⚗️ **HelixForge Studio** | 100% client-side 8-module bioinformatics workbench (ORFs, CRISPR, DP alignment, NJ/UPGMA trees, 3D PDB viewer, script generator) | `React 19` `TypeScript` `HTML5 Canvas` | [Live App](https://helixforge-studio.netlify.app) · [Repo](https://github.com/Adventure-07/helixforge-studio) |
+| 💊 **BatchADME Studio** | Frosted-glass molecular & PK cockpit with RDKit/OpenChemLib 2D structures, BOILED-Egg map, 3D chemical space & bioavailability radar | `React` `FastAPI` `RDKit` `Three.js` | [Live App](https://batchadme-studio.netlify.app) · [Repo](https://github.com/Adventure-07/batchadme-studio) |
+| 🧪 **BioDataTrust** | Full-stack experimental bioactivity quality & pairwise comparability verification platform over ChEMBL records | `Python` `FastAPI` `React` `ChEMBL` | [Live App](https://bio-data-trust-deploy.vercel.app/) |
+
+---
+
+## 🔬 Bioinformatics Pipelines & Computational Biology
+
+| Repository / Project | Domain & Verified Output | Stack | Link |
+|:---------------------|:-------------------------|:------|:-----|
+| **scRNA-seq Explorer** | PBMC single-cell QC (104/120 cells pass), CP10K+log1p, Fano HVG selection, pure-Python PCA + K-Means++ (4 clusters) & Welch marker CSV/HTML | `Python` `PCA` `K-Means++` `unittest` | [GitHub](https://github.com/Adventure-07/scrna-seq-explorer) |
+| **AutoPhyloBuilder** | Multi-FASTA evolutionary distances (`p-distance`, `JC69`, `K2P`), Neighbor-Joining & UPGMA trees, 100-replicate bootstrap & Newick/SVG export | `Python` `NJ` `UPGMA` `Newick` `unittest` | [GitHub](https://github.com/Adventure-07/auto-phylo-builder) |
+| **GSE10072 Lung Expression Capstone** | 22,283 Affymetrix probes across 107 arrays (859 BH-FDR hits, 100% matched-pair persistence, CYP1B1 smoking confounder isolation) | `Python` `Welch t-test` `BH FDR` | [GitHub](https://github.com/Adventure-07/capstone-public-dataset-analysis) |
+| **BLASTP Swiss-Prot Annotation CLI** | Automated EMBL-EBI REST BLASTP 2.16.0+ workflow separating 100 human HBB orthologs from higher-scoring HBD paralogs | `Python` `EMBL-EBI REST` `BLASTP` | [GitHub](https://github.com/Adventure-07/database-search-annotation) |
+| **phiX174 Genome & Sequence CLI** | 4-stage viral genome pipeline (5,386 bp GC profiling, 6-frame overlapping ORFs) + FASTA/FASTQ QC suite | `Python` `FASTA` `FASTQ` `unittest` | [Pipeline](https://github.com/Adventure-07/scripted-analysis-pipeline) · [Seq](https://github.com/Adventure-07/sequence-handling-) |
+
+**Additional Research & Systems Work**
+- **Soil Microbiome Metagenomics (AIxLife 2026 Poster):** Assembled 15.1 GB soil datasets (`SRR20019782`, `SRR20019783`) via `MEGAHIT`, `Bowtie2`, `MetaBAT2`, `Prodigal`, and `DIAMOND/KEGG` into **89,488 contigs (~43 Mb)** and **460 functional genes**.
+- **Genomic Variant Calling & HBB Annotator:** Three-stage dependency-free Python pipeline emitting VCF v4.2 (`12 called / 9 PASS`, `Ti/Tv = 7.0`) and HGVS c./p. impact annotations for pathogenic HBB variants (HbS, HbC, HbE, beta-thalassemia).
+- **Nextflow *Shigella sonnei* NGS Workflow:** Reproducible paired-end bacterial alignment and annotation pipeline (`FastQC`, `BWA`, `SAMtools`, `BCFtools`, `SnpEff`).
+- **Portable Offline AI v2:** Zero-install local GGUF inference (`llama.cpp` Vulkan & Apple Metal) + private document RAG engineered for a 32 GB USB drive.
+
+---
+
+## 💼 Industry Experience & Credentials
+
+<details open>
+<summary><strong>InSilicoMics Research Pvt. Ltd.</strong> — 2× Offline Bioinformatics Internships</summary>
+
+- **Intern — Drug Design & Molecular Docking** · *TNAU Campus, Coimbatore (Offline)* · Jun 2026 – Jul 2026
+  - Executed protein/ligand preparation, AutoDock Vina docking, binding-interaction scoring, and molecular dynamics workflows.
+- **Bioinformatics Intern — NGS & Genomics** · *Ooty, Tamil Nadu (Offline)* · Dec 2025
+  - Ran Linux-based next-generation sequencing quality control, sequence handling, and alignment pipelines.
 
 </details>
 
+- **AIxLife 2026 International Conference:** Poster presentation on Soil Microbiome Metagenomics (Guide: Vishnu Raj S).
+- **Forage Industry Job Simulations:** *Pfizer — Molecule to Market* (Sep 2026) · *Tata — GenAI Powered Data Analytics* (Aug 2026) · *Deloitte — Cyber* (Jul 2026).
+
 ---
 
-## 🚀 Featured Projects
+## 🛠️ Core Stack
+
+**Genomics & Structural Biology**
+![Nextflow](https://img.shields.io/badge/Nextflow-0DC09D?style=flat-square&logo=nextflow&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![RDKit](https://img.shields.io/badge/RDKit_Cheminformatics-336699?style=flat-square)
+![AutoDock Vina](https://img.shields.io/badge/AutoDock_Vina-C2410C?style=flat-square)
+![NCBI BLAST](https://img.shields.io/badge/NCBI_BLAST_&_GEO-1D4ED8?style=flat-square)
+
+**Web, 3D & Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![C++](https://img.shields.io/badge/C%20%2F%20C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-| Project | Stack | Highlights |
-|:--------|:------|:-----------|
-| 🧬 **DNA Sequence Analyzer** | `C` `Perl` | Processes raw DNA sequences; computes GC content metrics; fully automated pipeline |
-| 🗂️ **Linux File Management Automation** | `Shell Script` `Linux` | Suite of shell scripts automating file operations; reduces manual effort significantly |
+<a href="https://github.com/Adventure-07">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Adventure-07&show_icons=true&hide_border=true&include_all_commits=true&bg_color=1c1917&title_color=fb923c&icon_color=2dd4bf&text_color=f5f5f4&border_radius=10" alt="Adventure-07 GitHub Stats"/>
+</a>
+<a href="https://github.com/Adventure-07">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adventure-07&layout=compact&hide_border=true&bg_color=1c1917&title_color=fb923c&text_color=f5f5f4&langs_count=8&border_radius=10" alt="Adventure-07 Top Languages"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Adventure-07">
+  <img src="https://streak-stats.demolab.com?user=Adventure-07&hide_border=true&background=1C1917&ring=FB923C&fire=EA580C&currStreakLabel=FB923C&sideLabels=2DD4BF&dates=A8A29E&currStreakNum=F5F5F4&sideNums=F5F5F4&stroke=292524&border_radius=10" alt="Adventure-07 Streak Stats"/>
+</a>
 
 </div>
 
 ---
 
-## 🏅 Achievements
+## 📬 Connect
 
 <div align="center">
 
-| 🏆 | Achievement | Details |
-|:---:|:------------|:--------|
-| 📄 | **International Conference Publication** | Published at *AI×Life 2026* — "Advances in Computational Biology Across Scales for Life & Health Sciences" |
-| 🎤 | **International Conference Presentation** | Presented research at *AI×Life 2026* International Conference |
-| 🎓 | **Growth & Operations Certificate** | Issued by Learnnex — Jan 2026 |
-| 🔬 | **Internship Completion Certificate** | Insilicomics Research Pvt. Ltd. — NGS & Bioinformatics |
+[![3D Portfolio](https://img.shields.io/badge/Portfolio-adventure--07.github.io-ea580c?style=flat-square&logo=githubpages&logoColor=white)](https://adventure-07.github.io/Jaghannathan-Lab-3D/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jaghannathan--m-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaghannathan-m-06281b371)
+[![Email](https://img.shields.io/badge/Email-jaghannathan04092006%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jaghannathan04092006@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Adventure--07-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Adventure-07)
+![Profile Views](https://komarev.com/ghpvc/?username=Adventure-07&color=ea580c&style=flat-square&label=Profile+Views)
 
 </div>
 
----
-
-## 🎓 Education
-
-<div align="center">
-
-| Degree / Level | Institution | Period | Score |
-|:---------------|:------------|:-------|:------|
-| 🎓 B.Tech – Bioinformatics (2nd Year) | SASTRA Deemed University | Jan 2024 – Jan 2028 | GPA: 6.18 |
-| 📚 7th – 12th Standard | Velammal Bodhi Campus, Thanjavur | May 2018 – May 2024 | — |
-| 📚 Pre-KG – 6th Standard | Blossom Public School, Thanjavur | Apr 2018 | — |
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-```
-🧬 Computational Biology    →  Structural Bioinformatics, Molecular Docking
-🤖 Machine Learning         →  Genomics ML, Sequence Models, Scikit-learn
-☁️  Cloud & DevOps          →  Linux Administration, Bash Automation
-🔬 NGS Pipelines            →  Read Alignment, Variant Calling, RNA-seq
-💡 Prompt Engineering       →  LLM Workflows, AI-assisted Research Tools
-```
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jaghannathan-m-06281b371)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jaghannathan04092006@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jaghannathan)
-
-![Profile Views](https://komarev.com/ghpvc/?username=jaghannathan&color=70a5fd&style=flat-square&label=Profile+Views)
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9a3412,50:ea580c,100:0f766e&height=110&section=footer&animation=fadeIn" width="100%"/>
