@@ -52,6 +52,7 @@ class Jaghannathan:
 
 | Repository / Project | Domain & Verified Output | Stack | Link |
 |:---------------------|:-------------------------|:------|:-----|
+| **Genomic Variant Calling & Annotator** | 3-stage dependency-free Python pileup caller emitting VCF v4.2 (`12 called / 9 PASS`, `Ti/Tv = 7.0`) & HGVS c./p. HBB pathogenic annotations | `Python` `VCF v4.2` `HGVS` `unittest` | [GitHub](https://github.com/Adventure-07/variant-calling-annotator) |
 | **scRNA-seq Explorer** | PBMC single-cell QC (104/120 cells pass), CP10K+log1p, Fano HVG selection, pure-Python PCA + K-Means++ (4 clusters) & Welch marker CSV/HTML | `Python` `PCA` `K-Means++` `unittest` | [GitHub](https://github.com/Adventure-07/scrna-seq-explorer) |
 | **AutoPhyloBuilder** | Multi-FASTA evolutionary distances (`p-distance`, `JC69`, `K2P`), Neighbor-Joining & UPGMA trees, 100-replicate bootstrap & Newick/SVG export | `Python` `NJ` `UPGMA` `Newick` `unittest` | [GitHub](https://github.com/Adventure-07/auto-phylo-builder) |
 | **GSE10072 Lung Expression Capstone** | 22,283 Affymetrix probes across 107 arrays (859 BH-FDR hits, 100% matched-pair persistence, CYP1B1 smoking confounder isolation) | `Python` `Welch t-test` `BH FDR` | [GitHub](https://github.com/Adventure-07/capstone-public-dataset-analysis) |
@@ -60,7 +61,6 @@ class Jaghannathan:
 
 **Additional Research & Systems Work**
 - **Soil Microbiome Metagenomics (AIxLife 2026 Poster):** Assembled 15.1 GB soil datasets (`SRR20019782`, `SRR20019783`) via `MEGAHIT`, `Bowtie2`, `MetaBAT2`, `Prodigal`, and `DIAMOND/KEGG` into **89,488 contigs (~43 Mb)** and **460 functional genes**.
-- **Genomic Variant Calling & HBB Annotator:** Three-stage dependency-free Python pipeline emitting VCF v4.2 (`12 called / 9 PASS`, `Ti/Tv = 7.0`) and HGVS c./p. impact annotations for pathogenic HBB variants (HbS, HbC, HbE, beta-thalassemia).
 - **Nextflow *Shigella sonnei* NGS Workflow:** Reproducible paired-end bacterial alignment and annotation pipeline (`FastQC`, `BWA`, `SAMtools`, `BCFtools`, `SnpEff`).
 - **Portable Offline AI v2:** Zero-install local GGUF inference (`llama.cpp` Vulkan & Apple Metal) + private document RAG engineered for a 32 GB USB drive.
 
