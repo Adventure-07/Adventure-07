@@ -8,6 +8,7 @@
 
 [![Live 3D DNA Portfolio](https://img.shields.io/badge/3D_DNA_Portfolio-Explore_Live-ea580c?style=for-the-badge&logo=vercel&logoColor=white)](https://adventure-07.github.io/Jaghannathan-Lab-3D/)
 [![HelixForge Studio](https://img.shields.io/badge/HelixForge_Studio-Live_Workbench-0d9488?style=for-the-badge&logo=netlify&logoColor=white)](https://helixforge-studio.netlify.app)
+[![ReportLens](https://img.shields.io/badge/ReportLens-Live_Clarity_Studio-0f766e?style=for-the-badge&logo=netlify&logoColor=white)](https://reportlens-studio.netlify.app)
 [![BatchADME Studio](https://img.shields.io/badge/BatchADME_Studio-Live_Cockpit-4f46e5?style=for-the-badge&logo=netlify&logoColor=white)](https://batchadme-studio.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaghannathan-m-06281b371)
 
@@ -41,10 +42,11 @@ class Jaghannathan:
 
 | Platform | Overview | Stack | Links |
 |:---------|:---------|:------|:------|
-| 🧬 **Jaghannathan Lab 3D** | Sculptural 3D DNA Double Helix portfolio with 13 zoomable molecular loci showcasing genomics, docking, and AI systems | `React 19` `Three.js` `TypeScript` | [Live Site](https://adventure-07.github.io/Jaghannathan-Lab-3D/) · [Repo](https://github.com/Adventure-07/Jaghannathan-Lab-3D) |
-| ⚗️ **HelixForge Studio** | 100% client-side 8-module bioinformatics workbench (ORFs, CRISPR, DP alignment, NJ/UPGMA trees, 3D PDB viewer, script generator) | `React 19` `TypeScript` `HTML5 Canvas` | [Live App](https://helixforge-studio.netlify.app) · [Repo](https://github.com/Adventure-07/helixforge-studio) |
+| 🧬 **Jaghannathan Lab 3D** | Sculptural 3D DNA Double Helix portfolio with 15 zoomable molecular loci showcasing genomics, docking, and AI systems | `React 19` `Three.js` `TypeScript` | [Live Site](https://adventure-07.github.io/Jaghannathan-Lab-3D/) · [Repo](https://github.com/Adventure-07/Jaghannathan-Lab-3D) |
+| 🩺 **ReportLens** | Zero-upload lab & paper report clarity studio with camera/photo OCR, 64 biomarkers (10 panels), EN/TA/HI/ES, AES-256-GCM vault & printable Doctor Brief | `React 19` `Tesseract.js` `Web Crypto` `PWA` | [Live App](https://reportlens-studio.netlify.app) |
+| ⚗️ **HelixForge Studio** | 100% client-side 8-module bioinformatics workbench (ORFs, CRISPR, DP alignment, NJ/UPGMA trees, 3D PDB viewer, script generator) | `React 19` `TypeScript` `HTML5 Canvas` | [Live App](https://helixforge-studio.netlify.app) |
 | 💊 **BatchADME Studio** | Frosted-glass molecular & PK cockpit with RDKit/OpenChemLib 2D structures, BOILED-Egg map, 3D chemical space & bioavailability radar | `React` `FastAPI` `RDKit` `Three.js` | [Live App](https://batchadme-studio.netlify.app) · [Repo](https://github.com/Adventure-07/batchadme-studio) |
-| 🧪 **BioDataTrust** | Full-stack experimental bioactivity quality & pairwise comparability verification platform over ChEMBL records | `Python` `FastAPI` `React` `ChEMBL` | [Live App](https://bio-data-trust-deploy.vercel.app/) |
+| 🧪 **BioDataTrust** | Full-stack experimental bioactivity quality & pairwise comparability verification platform over ChEMBL records | `Python` `FastAPI` `React` `ChEMBL` | [Live App](https://bio-data-trust-deploy.vercel.app/) · [Repo](https://github.com/Adventure-07/BioDataTrust-deploy) |
 
 ---
 
@@ -52,6 +54,7 @@ class Jaghannathan:
 
 | Repository / Project | Domain & Verified Output | Stack | Link |
 |:---------------------|:-------------------------|:------|:-----|
+| **BioCheck (RC1)** | Offline RNA-seq count-matrix & sample-metadata QC toolkit catching missing values, duplicates, invalid counts & swapped sample order (CLI / Python / Tkinter GUI / HTML) | `Python 3.10+` `RNA-seq QC` `GUI` | [GitHub](https://github.com/Adventure-07/BioCheck) |
 | **Genomic Variant Calling & Annotator** | 3-stage dependency-free Python pileup caller emitting VCF v4.2 (`12 called / 9 PASS`, `Ti/Tv = 7.0`) & HGVS c./p. HBB pathogenic annotations | `Python` `VCF v4.2` `HGVS` `unittest` | [GitHub](https://github.com/Adventure-07/variant-calling-annotator) |
 | **scRNA-seq Explorer** | PBMC single-cell QC (104/120 cells pass), CP10K+log1p, Fano HVG selection, pure-Python PCA + K-Means++ (4 clusters) & Welch marker CSV/HTML | `Python` `PCA` `K-Means++` `unittest` | [GitHub](https://github.com/Adventure-07/scrna-seq-explorer) |
 | **AutoPhyloBuilder** | Multi-FASTA evolutionary distances (`p-distance`, `JC69`, `K2P`), Neighbor-Joining & UPGMA trees, 100-replicate bootstrap & Newick/SVG export | `Python` `NJ` `UPGMA` `Newick` `unittest` | [GitHub](https://github.com/Adventure-07/auto-phylo-builder) |
@@ -63,6 +66,7 @@ class Jaghannathan:
 - **Soil Microbiome Metagenomics (AIxLife 2026 Poster):** Assembled 15.1 GB soil datasets (`SRR20019782`, `SRR20019783`) via `MEGAHIT`, `Bowtie2`, `MetaBAT2`, `Prodigal`, and `DIAMOND/KEGG` into **89,488 contigs (~43 Mb)** and **460 functional genes**.
 - **Nextflow *Shigella sonnei* NGS Workflow:** Reproducible paired-end bacterial alignment and annotation pipeline (`FastQC`, `BWA`, `SAMtools`, `BCFtools`, `SnpEff`).
 - **Portable Offline AI v2:** Zero-install local GGUF inference (`llama.cpp` Vulkan & Apple Metal) + private document RAG engineered for a 32 GB USB drive.
+- **Additional Public Repositories:** [VoiceMolAI](https://github.com/Adventure-07/VoiceMolAI) · [CodeAlpha Bioinformatics Internship](https://github.com/Adventure-07/CodeAlpha-Bioinformatics-Internship).
 
 ---
 
